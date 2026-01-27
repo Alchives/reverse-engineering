@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <android.support.v4.view.ViewPager android:id="@+id/guide_viewpager" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never"/>
+    <LinearLayout android:layout_gravity="bottom|center_vertical|center_horizontal|center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="50dp">
+        <TextView android:id="@+id/guide_viewpager1" android:background="@drawable/guide_off" android:layout_width="8dp" android:layout_height="8dp"/>
+        <TextView android:id="@+id/guide_viewpager2" android:background="@drawable/guide_off" android:layout_width="8dp" android:layout_height="8dp" android:layout_marginLeft="20dp"/>
+        <TextView android:id="@+id/guide_viewpager3" android:background="@drawable/guide_off" android:layout_width="8dp" android:layout_height="8dp" android:layout_marginLeft="20dp"/>
+        <TextView android:id="@+id/guide_viewpager4" android:background="@drawable/guide_off" android:layout_width="8dp" android:layout_height="8dp" android:layout_marginLeft="20dp"/>
+    </LinearLayout>
+</FrameLayout>

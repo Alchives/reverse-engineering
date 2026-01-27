@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.chipsea.btcontrol.newversion.view.widget.CustomViewPager android:id="@+id/connect_vp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1"/>
+    <RadioGroup android:orientation="horizontal" android:id="@+id/main_tab" android:background="#fff" android:layout_width="match_parent" android:layout_height="60dp">
+        <RadioButton android:textSize="12dp" android:id="@+id/rb_dashboard" android:checked="true" android:text="@string/menuWeightDynamic" android:drawableTop="@drawable/rd_dashboard_bg" style="@style/rd_base_style"/>
+        <RadioButton android:textSize="12dp" android:id="@+id/rb_family" android:text="@string/menuFamily" android:drawableTop="@drawable/rd_family_bg" style="@style/rd_base_style"/>
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="0.5">
+            <ImageView android:layout_gravity="center" android:id="@+id/iv_up_scale" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/up_scale"/>
+            <com.chipsea.view.text.CustomTextView android:textColor="@color/rd_tv_bg" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/up_scale" app:customtTextSize="28" app:customtTypeface="9"/>
+        </LinearLayout>
+        <RadioButton android:textSize="12dp" android:id="@+id/rb_support" android:text="@string/rd_support_tv" android:drawableTop="@drawable/rd_support_bg" style="@style/rd_base_style"/>
+        <RadioButton android:textSize="12dp" android:id="@+id/rb_set" android:text="@string/menuSetting" android:drawableTop="@drawable/rd_set_bg" style="@style/rd_base_style"/>
+    </RadioGroup>
+</LinearLayout>

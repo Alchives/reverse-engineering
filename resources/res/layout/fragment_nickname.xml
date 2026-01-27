@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@mipmap/role_item_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/myselfAddName" custom:customtTextSize="50" custom:customtTypeface="2"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/blue" android:gravity="center" android:paddingLeft="20dp" android:paddingRight="20dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="@string/myselfNameTip" custom:customtTextSize="30" custom:customtTypeface="2"/>
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="2">
+        <com.chipsea.view.edit.CustomEditText android:gravity="center" android:layout_gravity="center" android:id="@+id/nickname_edit" android:background="@mipmap/role_nickname" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:maxLength="16"/>
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:layout_gravity="center" android:id="@+id/company_logo" android:layout_width="match_parent" android:layout_height="0dp" android:layout_margin="10dp" android:scaleType="fitCenter" android:layout_weight="1"/>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <ListView android:id="@+id/company_info" android:background="@drawable/gray_stroke_box" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20dp" android:layout_marginRight="20dp" android:listSelector="@android:color/transparent" android:divider="@color/gray" android:dividerHeight="1dp"/>
+    </FrameLayout>
+</LinearLayout>

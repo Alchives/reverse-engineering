@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@mipmap/dy_top_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <FrameLayout android:id="@+id/item_dynamic_title_ll" android:visibility="visible" android:layout_width="match_parent" android:layout_height="50dp"/>
+    <FrameLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="250dp">
+        <TextView android:textSize="13sp" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:id="@+id/matchText" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15dp" android:text="@string/matchDataTip"/>
+        <FrameLayout android:layout_gravity="center_horizontal" android:id="@+id/dashboard_fl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="42dp">
+            <com.chipsea.btcontrol.newversion.view.widget.CircleRangeView android:id="@+id/weight_range_crv" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </FrameLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="bottom" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="23dp" android:layout_marginBottom="45dp">
+            <TextView android:textSize="13sp" android:textColor="@color/white" android:id="@+id/bmi_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/detailBmi"/>
+            <TextView android:textSize="20sp" android:textColor="@color/white" android:id="@+id/bmi_value_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="xx"/>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="bottom|right|center_vertical|center_horizontal|center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="18dp" android:layout_marginBottom="45dp">
+            <TextView android:textSize="13sp" android:textColor="@color/white" android:id="@+id/bmr_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BMR"/>
+            <TextView android:textSize="20sp" android:textColor="@color/white" android:id="@+id/bmr_value_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="xx"/>
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

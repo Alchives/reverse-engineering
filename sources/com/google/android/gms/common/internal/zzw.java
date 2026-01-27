@@ -1,0 +1,27 @@
+package com.google.android.gms.common.internal;
+
+import android.app.Activity;
+import android.content.Intent;
+
+/* access modifiers changed from: package-private */
+/* loaded from: classes.dex */
+public final class zzw extends zzv {
+    private /* synthetic */ Activity val$activity;
+    private /* synthetic */ Intent val$intent;
+    private /* synthetic */ int val$requestCode;
+
+    /* access modifiers changed from: package-private */
+    public zzw(Intent intent, Activity activity, int i) {
+        this.val$intent = intent;
+        this.val$activity = activity;
+        this.val$requestCode = i;
+    }
+
+    @Override // com.google.android.gms.common.internal.zzv
+    public final void zzale() {
+        Intent intent = this.val$intent;
+        if (intent != null) {
+            this.val$activity.startActivityForResult(intent, this.val$requestCode);
+        }
+    }
+}

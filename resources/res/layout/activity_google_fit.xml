@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@color/activityBackground" android:paddingBottom="30dp" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.2">
+        <ImageView android:layout_width="70dp" android:layout_height="70dp" android:src="@mipmap/ic_launcher"/>
+        <ImageView android:padding="20dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/link_arrow"/>
+        <ImageView android:layout_width="70dp" android:layout_height="70dp" android:src="@mipmap/google_fit_icon"/>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:padding="20dp" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <com.chipsea.view.text.CustomTextView android:gravity="center" android:layout_gravity="center_horizontal" android:id="@+id/google_fit_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settingGoogleFitTip" app:customtTextSize="36"/> android:textColor=&quot;@color/common_plus_signin_btn_text_light_default&quot; 
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:layout_gravity="center_horizontal" android:id="@+id/google_fit_connect" android:background="@drawable/google_fit_connect_box" android:padding="12dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="60dp" android:text="@string/settingGoogleFit"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:paddingLeft="16dp" android:paddingTop="20dp" android:paddingRight="16dp" android:layout_width="match_parent" android:layout_height="match_parent">
+    <FrameLayout android:background="@android:color/white" android:paddingLeft="12dp" android:paddingTop="16dp" android:paddingRight="12dp" android:paddingBottom="16dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@+id/push_image" android:layout_width="match_parent" android:layout_height="158dp" android:src="@mipmap/push_default" android:scaleType="fitXY"/>
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:orientation="vertical" android:background="#60000000" android:padding="6dp" android:layout_width="match_parent" android:layout_height="50dp">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+                <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:id="@+id/push_tag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="sdsds" custom:customtTextSize="32" custom:customtTypeface="2"/>
+                <TextView android:background="@android:color/white" android:layout_width="1dp" android:layout_height="10dp" android:layout_marginLeft="6dp" android:layout_marginRight="6dp"/>
+                <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:id="@+id/push_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ssssssssssss" custom:customtTextSize="32" custom:customtTypeface="2"/>
+            </LinearLayout>
+            <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:id="@+id/push_time" android:layout_width="wrap_content" android:layout_height="0dp" android:layout_weight="1" custom:customtTextSize="26" custom:customtTypeface="2"/>
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@android:color/white" android:paddingLeft="20dp" android:paddingRight="20dp" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:id="@+id/head_line" android:background="@color/line" android:layout_width="2dp" android:layout_height="16dp" android:layout_marginLeft="26dp"/>
+    <RelativeLayout android:id="@+id/head" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.chipsea.view.CircleImageView android:id="@+id/item_swipe_head_image" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginLeft="2dp" android:src="@mipmap/default_head_image" app:civ_border_color="@color/borderColor" app:civ_border_width="2dp"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:id="@+id/item_swipe_head_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12dp" android:layout_toRightOf="@+id/item_swipe_head_image" android:layout_centerVertical="true" app:customtTextSize="38" app:customtTypeface="2"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:gravity="center" android:id="@+id/item_swipe_date" android:paddingRight="20dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2015-10-24" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:customtTextSize="32" app:customtTypeface="2"/>
+    </RelativeLayout>
+    <FrameLayout android:paddingLeft="21dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:background="@color/line" android:layout_width="2dp" android:layout_height="30dp" android:layout_marginLeft="5dp"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/darkGrey" android:gravity="center" android:layout_gravity="center_vertical" android:id="@+id/item_swipe_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:drawableLeft="@mipmap/flag_time" android:drawablePadding="10dp" app:customtTextSize="24" app:customtTypeface="2"/>
+    </FrameLayout>
+    <cn.bingoogolapple.swipeitemlayout.BGASwipeItemLayout android:id="@+id/swipe_view" android:background="@color/line" android:layout_width="match_parent" android:layout_height="94dp" app:bga_sil_bottomMode="0" app:bga_sil_swipeDirection="0">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="#ed4242" android:paddingRight="20dp" android:layout_width="130dp" android:layout_height="match_parent">
+            <ImageView android:id="@+id/item_swipe_delete" android:padding="20dp" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/delete"/>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+                <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:id="@+id/item_swipe_content_weight_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="102.9" app:customtTextSize="70" app:customtTypeface="7"/>
+                <com.chipsea.view.text.CustomTextView android:textColor="@color/darkGrey" android:id="@+id/item_swipe_content_weight_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" app:customtTextSize="30" app:customtTypeface="2"/>
+            </LinearLayout>
+            <TextView android:background="#10000000" android:layout_width="1dp" android:layout_height="match_parent" android:layout_marginTop="16dp" android:layout_marginBottom="16dp"/>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+                <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:id="@+id/item_swipe_content_axuge_value" android:layout_width="wrap_content" android:layout_height="wrap_content" app:customtTextSize="70" app:customtTypeface="7"/>
+                <com.chipsea.view.text.CustomTextView android:textColor="@color/darkGrey" android:id="@+id/item_swipe_content_axuge_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="@string/roleDataAxurage" app:customtTextSize="30" app:customtTypeface="2"/>
+            </LinearLayout>
+        </LinearLayout>
+    </cn.bingoogolapple.swipeitemlayout.BGASwipeItemLayout>
+</LinearLayout>

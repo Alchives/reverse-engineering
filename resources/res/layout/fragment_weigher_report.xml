@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+    <FrameLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/roledata_weight_image_bg"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:layout_gravity="center" android:id="@+id/weight_value" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:customtTextSize="70" custom:customtTypeface="4"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:layout_gravity="bottom|center_vertical|center_horizontal|center" android:id="@+id/weight_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:customtTextSize="26" custom:customtTypeface="2"/>
+    </FrameLayout>
+    <FrameLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/roledata_weight_image_bg"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:layout_gravity="center" android:id="@+id/goal_value" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:customtTextSize="90" custom:customtTypeface="4"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:layout_gravity="bottom|center_vertical|center_horizontal|center" android:id="@+id/goal_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:customtTextSize="26" custom:customtTypeface="2"/>
+    </FrameLayout>
+</LinearLayout>

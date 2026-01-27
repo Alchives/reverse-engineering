@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="#f1f0f5" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.1">
+        <com.chipsea.view.text.CustomTextView android:textColor="#90000000" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/aboutGoaltitle" custom:customtTextSize="28" custom:customtTypeface="2"/>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp">
+            <com.chipsea.view.text.CustomTextView android:textColor="@color/blue" android:id="@+id/goal_stander_weight_value" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:customtTextSize="46" custom:customtTypeface="1"/>
+            <com.chipsea.view.text.CustomTextView android:textStyle="bold" android:textColor="#129bff" android:id="@+id/goal_stander_weight_unit" android:paddingLeft="5dp" android:paddingTop="6dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/kilo" custom:customtTextSize="28" custom:customtTypeface="2"/>
+        </LinearLayout>
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.3"/>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginLeft="20dp" android:layout_marginRight="20dp" android:baselineAligned="false" android:layout_weight="3.4">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/white_top_corner_box" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.9">
+            <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:gravity="center" android:id="@+id/goal_weight_ruler_unit" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5dp" android:text="@string/aboutGoalUnit" custom:customtTextSize="32" custom:customtTypeface="2"/>
+            <com.chipsea.view.text.CustomTextView android:textColor="@color/blue" android:gravity="center" android:id="@+id/goal_weight_ruler_value" android:layout_width="match_parent" android:layout_height="wrap_content" custom:customtTextSize="150" custom:customtTypeface="1"/>
+        </LinearLayout>
+        <FrameLayout android:background="@drawable/blue_bottom_corner_box" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+            <com.chipsea.view.ruler.RulerWheel android:layout_gravity="center" android:id="@+id/goal_weight_ruler" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="10dp" custom:lineColorMax="@android:color/white" custom:lineColorMin="@android:color/white" custom:lineDivider="10dp" custom:maxValue="2000" custom:mode="0" custom:rulerTextColor="@android:color/white" custom:rulerTextSize="15" custom:scaleWidth="1dp" custom:showScaleValue="true"/>
+            <ImageView android:layout_gravity="center" android:background="@android:color/white" android:layout_width="2dp" android:layout_height="match_parent" android:layout_marginBottom="38dp"/>
+        </FrameLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.2">
+        <ImageView android:id="@+id/goal_cancle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="60dp" android:src="@mipmap/goal_no"/>
+        <ImageView android:id="@+id/goal_sure" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/goal_ok"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="@dimen/headMaginTop" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.6">
+        <ImageView android:id="@+id/back" android:layout_width="0dp" android:layout_height="wrap_content" android:src="@mipmap/flag_menu" android:layout_weight="1"/>
+        <RelativeLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3.8">
+            <com.chipsea.view.CircleImageView android:id="@+id/trend_head_image" android:layout_width="44dp" android:layout_height="44dp" android:src="@mipmap/default_head_image" android:layout_centerInParent="true" custom:civ_border_color="@color/borderColor" custom:civ_border_width="2dp"/>
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2dp" android:src="@mipmap/trend_role_arrow" android:layout_toRightOf="@+id/trend_head_image" android:layout_centerInParent="true"/>
+        </RelativeLayout>
+        <ImageView android:id="@+id/trend_share" android:paddingRight="16dp" android:visibility="gone" android:layout_width="0dp" android:layout_height="wrap_content" android:src="@mipmap/flag_share" android:layout_weight="1.2"/>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="14">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <TextView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.8"/>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.3">
+                    <View android:id="@+id/point1" android:background="@drawable/trend_item_on" android:layout_width="6dp" android:layout_height="6dp"/>
+                    <View android:id="@+id/point2" android:background="@drawable/trend_item_off" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginLeft="10dp"/>
+                    <View android:id="@+id/point3" android:background="@drawable/trend_item_off" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginLeft="10dp"/>
+                    <View android:id="@+id/point4" android:background="@drawable/trend_item_off" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginLeft="10dp"/>
+                    <View android:id="@+id/point5" android:background="@drawable/trend_item_off" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginLeft="10dp"/>
+                    <View android:id="@+id/point6" android:background="@drawable/trend_item_off" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginLeft="10dp"/>
+                    <View android:id="@+id/point7" android:background="@drawable/trend_item_off" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginLeft="10dp"/>
+                    <View android:id="@+id/point8" android:background="@drawable/trend_item_off" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginLeft="10dp"/>
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="2">
+                    <com.chipsea.view.text.CustomTextView android:textColor="@color/yellow" android:id="@+id/ternd_average" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="102.9" custom:customtTextSize="140" custom:customtTypeface="6"/>
+                    <LinearLayout android:orientation="vertical" android:paddingLeft="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:gravity="center" android:background="@drawable/grey_circle_corner_box" android:paddingLeft="6dp" android:paddingTop="2dp" android:paddingRight="6dp" android:paddingBottom="2dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/trendAverage" custom:customtTextSize="24" custom:customtTypeface="0"/>
+                        <com.chipsea.view.text.CustomTextView android:textColor="@color/yellow" android:id="@+id/trend_average_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="kg" custom:customtTextSize="38" custom:customtTypeface="6"/>
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:paddingLeft="30dp" android:paddingRight="30dp" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.6">
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="0.8">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+                            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/trend_height"/>
+                            <com.chipsea.view.text.CustomTextView android:textColor="#64000000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginRight="4dp" android:text="@string/trendHeightest" custom:customtTextSize="28" custom:customtTypeface="2"/>
+                            <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:id="@+id/trend_value_heigh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="102.3kg" android:singleLine="true" custom:customtTextSize="36" custom:customtTypeface="6"/>
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+                            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/trend_low"/>
+                            <com.chipsea.view.text.CustomTextView android:textColor="#64000000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginRight="4dp" android:text="@string/trendLowest" custom:customtTextSize="28" custom:customtTypeface="2"/>
+                            <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:id="@+id/trend_velue_low" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="98.3kg" android:singleLine="true" custom:customtTextSize="36" custom:customtTypeface="6"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:paddingLeft="30dp" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1.2">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+                            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/trend_compare"/>
+                            <com.chipsea.view.text.CustomTextView android:textColor="#64000000" android:id="@+id/trend_compare_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginRight="4dp" custom:customtTextSize="28" custom:customtTypeface="2"/>
+                            <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:id="@+id/trend_compare_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+22.3kg" android:singleLine="true" custom:customtTextSize="36" custom:customtTypeface="6"/>
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+                            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/trend_weight_date"/>
+                            <com.chipsea.view.text.CustomTextView android:textColor="#64000000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginRight="4dp" android:text="@string/trendWeight" custom:customtTextSize="28" custom:customtTypeface="2"/>
+                            <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:id="@+id/trend_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" custom:customtTextSize="36" custom:customtTypeface="6"/>
+                            <com.chipsea.view.text.CustomTextView android:textColor="#64000000" android:id="@+id/trend_weight_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_marginRight="4dp" android:text="@string/day" custom:customtTextSize="22" custom:customtTypeface="2"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <com.chipsea.view.SelecteScrollView android:id="@+id/trend_role_name" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="12dp" custom:mGravity="1" custom:mShadowsColor="@android:color/white" custom:mShadowsHeight="50" custom:mtextRatio="4" custom:mtextSize="13" custom:mtextcolor="@color/black"/>
+        </FrameLayout>
+        <LinearLayout android:orientation="vertical" android:background="@mipmap/trend_bg" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.5">
+            <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.6"/>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+                <com.chipsea.view.button.ThreeSwitchButton android:id="@+id/trend_date_selecte" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/week" custom:customtTextSize="33" custom:customtTypeface="2"/>
+                    <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="46dp" android:layout_marginRight="46dp" android:text="@string/month" custom:customtTextSize="33" custom:customtTypeface="2"/>
+                    <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/quarter" custom:customtTextSize="33" custom:customtTypeface="2"/>
+                </LinearLayout>
+            </LinearLayout>
+            <FrameLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="4.3">
+                <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:id="@+id/trend_date_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:layout_marginBottom="10dp" android:text="@string/day" custom:customtTextSize="28" custom:customtTypeface="2"/>
+                    <TextView android:background="#0070a9" android:layout_width="match_parent" android:layout_height="32dp"/>
+                </LinearLayout>
+                <com.chipsea.view.CustomBarChart android:id="@+id/trend_chart" android:layout_width="match_parent" android:layout_height="match_parent"/>
+            </FrameLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="#0070a9" android:paddingRight="20dp" android:paddingBottom="12dp" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+                <ImageView android:id="@+id/trend_date_selecte_left" android:paddingTop="12dp" android:paddingBottom="12dp" android:layout_width="0dp" android:layout_height="match_parent" android:src="@mipmap/date_left" android:layout_weight="1"/>
+                <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:gravity="center" android:id="@+id/trend_date_time" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="3" custom:customtTextSize="30" custom:customtTypeface="2"/>
+                <ImageView android:id="@+id/trend_date_selecte_right" android:paddingTop="12dp" android:paddingBottom="12dp" android:layout_width="0dp" android:layout_height="match_parent" android:src="@mipmap/date_right" android:layout_weight="1"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

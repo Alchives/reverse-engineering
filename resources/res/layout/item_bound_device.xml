@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:background="@color/activityBackground" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/state1Layout" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="15sp" android:textColor="#f06978" android:gravity="center" android:id="@+id/bluetooth_state" android:paddingLeft="10dp" android:paddingTop="10dp" android:paddingRight="10dp" android:paddingBottom="10dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/bound_open_bluetooth"/>
+        <ImageView android:id="@+id/bound_animation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:layout_centerInParent="true"/>
+        <TextView android:textSize="15sp" android:textColor="@color/white" android:paddingLeft="10dp" android:paddingRight="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="60dp" android:text="@string/tutorialboundTitle" android:layout_alignParentTop="true" android:layout_centerHorizontal="true"/>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/state2Layout" android:paddingLeft="40dp" android:paddingRight="40dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@mipmap/wave_center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="33sp" android:textColor="@color/activityBackground" android:gravity="center" android:id="@+id/bound_value" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:textSize="14sp" android:textColor="@color/activityBackground" android:gravity="center" android:id="@+id/bound_unit" android:paddingTop="2dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <TextView android:textSize="13sp" android:textColor="@color/white" android:gravity="bottom|center_vertical|center_horizontal|center" android:id="@+id/bound_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30dp" android:text="@string/tutorialBoundTip"/>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingLeft="12dp" android:paddingRight="12dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp">
+            <TextView android:textSize="15sp" android:textColor="@color/white" android:gravity="center" android:id="@+id/bound_device_research" android:background="@drawable/blue_stroke_corners_3" android:paddingTop="12dp" android:paddingBottom="12dp" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginRight="10dp" android:text="@string/tutorialReSearch" android:layout_weight="1"/>
+            <TextView android:textSize="15sp" android:textColor="@color/activityBackground" android:gravity="center" android:id="@+id/bound_device_sure" android:background="@drawable/blue_bg_corner_3_selector" android:paddingTop="12dp" android:paddingBottom="12dp" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:text="@string/tutorialSureBound" android:layout_weight="1"/>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

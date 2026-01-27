@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="center" android:orientation="vertical" android:background="@drawable/dilog_privacy_protocol_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:gravity="center" android:background="@drawable/dilog_privacy_protocol_top_bg" android:layout_width="match_parent" android:layout_height="55dp">
+        <TextView android:textSize="18dp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/welcom_use_jibao_baby_scale"/>
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:orientation="vertical" android:padding="15dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16sp" android:textColor="@color/index_tip_text" android:id="@+id/connect_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="@string/dilog_privacy_protocol_txt1" android:lineSpacingExtra="2dp"/>
+        </LinearLayout>
+    </ScrollView>
+    <TextView android:textSize="16dp" android:textColor="@color/white" android:gravity="center" android:id="@+id/agree_tv" android:background="@drawable/dilog_privacy_protocol_agree_bg" android:layout_width="match_parent" android:layout_height="40dp" android:layout_margin="15dp" android:text="@string/dilog_privacy_protocol_agree"/>
+    <TextView android:textSize="16dp" android:textColor="@color/index_tip_text" android:gravity="center" android:id="@+id/dis_agree_tv" android:paddingTop="5dp" android:paddingBottom="5dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15dp" android:layout_marginRight="15dp" android:layout_marginBottom="20dp" android:text="@string/dilog_privacy_protocol_disagree"/>
+</LinearLayout>

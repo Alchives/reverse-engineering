@@ -1,0 +1,41 @@
+package com.google.android.gms.fitness.result;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.common.api.Status;
+import com.google.android.gms.fitness.data.Session;
+import com.google.android.gms.internal.zzbfn;
+import java.util.ArrayList;
+
+/* loaded from: classes.dex */
+public final class zzi implements Parcelable.Creator<SessionStopResult> {
+    /* Return type fixed from 'java.lang.Object' to match base method */
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ SessionStopResult createFromParcel(Parcel parcel) {
+        int zzd = zzbfn.zzd(parcel);
+        Status status = null;
+        ArrayList arrayList = null;
+        int i = 0;
+        while (parcel.dataPosition() < zzd) {
+            int readInt = parcel.readInt();
+            int i2 = 65535 & readInt;
+            if (i2 == 2) {
+                status = (Status) zzbfn.zza(parcel, readInt, Status.CREATOR);
+            } else if (i2 == 3) {
+                arrayList = zzbfn.zzc(parcel, readInt, Session.CREATOR);
+            } else if (i2 != 1000) {
+                zzbfn.zzb(parcel, readInt);
+            } else {
+                i = zzbfn.zzg(parcel, readInt);
+            }
+        }
+        zzbfn.zzaf(parcel, zzd);
+        return new SessionStopResult(i, status, arrayList);
+    }
+
+    /* Return type fixed from 'java.lang.Object[]' to match base method */
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ SessionStopResult[] newArray(int i) {
+        return new SessionStopResult[i];
+    }
+}

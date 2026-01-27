@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="center" android:orientation="vertical" android:paddingLeft="8dp" android:paddingRight="8dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <com.chipsea.view.CircleImageView android:id="@+id/headImg" android:layout_width="54dp" android:layout_height="54dp" android:src="@mipmap/default_head_image"/>
+    <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:id="@+id/nameText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="天下安妮" app:customtTextSize="30"/>
+</LinearLayout>

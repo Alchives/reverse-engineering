@@ -1,0 +1,35 @@
+package com.google.android.gms.internal;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* loaded from: classes.dex */
+public final class zzbgv extends zzbfm {
+    public static final Parcelable.Creator<zzbgv> CREATOR = new zzbgs();
+    final String key;
+    private int versionCode;
+    final zzbgo<?, ?> zzgcs;
+
+    /* access modifiers changed from: package-private */
+    public zzbgv(int i, String str, zzbgo<?, ?> zzbgo) {
+        this.versionCode = i;
+        this.key = str;
+        this.zzgcs = zzbgo;
+    }
+
+    /* access modifiers changed from: package-private */
+    public zzbgv(String str, zzbgo<?, ?> zzbgo) {
+        this.versionCode = 1;
+        this.key = str;
+        this.zzgcs = zzbgo;
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel parcel, int i) {
+        int zze = zzbfp.zze(parcel);
+        zzbfp.zzc(parcel, 1, this.versionCode);
+        zzbfp.zza(parcel, 2, this.key, false);
+        zzbfp.zza(parcel, 3, (Parcelable) this.zzgcs, i, false);
+        zzbfp.zzai(parcel, zze);
+    }
+}

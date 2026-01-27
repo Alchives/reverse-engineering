@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="center_horizontal" android:orientation="vertical" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/darkGrey" android:layout_gravity="bottom|left|center_vertical|center_horizontal|center" android:id="@+id/item_roledata_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12dp" android:layout_marginTop="6dp" app:customtTextSize="30" app:customtTypeface="2"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:ellipsize="middle" android:gravity="center" android:layout_gravity="right" android:id="@+id/item_roledata_standard" android:background="@mipmap/roledata_tag1" android:paddingLeft="6dp" android:layout_width="48dp" android:layout_height="26dp" android:singleLine="true" app:customtTextSize="26" app:customtTypeface="2"/>
+    </FrameLayout>
+    <com.chipsea.view.text.CustomTextView android:textColor="#7e000000" android:id="@+id/item_roledata_value" android:paddingTop="20dp" android:paddingBottom="26dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:customtTextSize="62" app:customtTypeface="5"/>
+</LinearLayout>

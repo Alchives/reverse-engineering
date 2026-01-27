@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:gravity="center" android:orientation="vertical" android:background="@drawable/white_corner_box_dialog" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/blue_top_corner_box" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <FrameLayout android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:paddingTop="20dp" android:paddingBottom="20dp" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/unMatchMember" custom:customtTextSize="40" custom:customtTypeface="2"/>
+                <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="60dp" android:layout_marginTop="3dp" android:layout_marginRight="60dp" android:text="@string/unMatchMemberTip" custom:customtTextSize="28" custom:customtTypeface="2"/>
+                <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:id="@+id/match_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" custom:customtTextSize="80" custom:customtTypeface="4"/>
+                <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:id="@+id/match_value_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:customtTextSize="32" custom:customtTypeface="4"/>
+            </LinearLayout>
+            <ImageView android:layout_gravity="right" android:id="@+id/match_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20dp" android:src="@mipmap/role_add_cancel"/>
+        </FrameLayout>
+    </LinearLayout>
+    <GridView android:gravity="center" android:id="@+id/match_role_gridview" android:background="@drawable/white_corner_box_dialog" android:paddingLeft="6dp" android:paddingTop="16dp" android:paddingRight="6dp" android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginBottom="16dp" android:listSelector="@android:color/white" android:layout_weight="1"/>
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@drawable/white_corner_box" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@+id/tip_text" android:padding="26dp" android:layout_width="match_parent" android:layout_height="wrap_content" custom:customtTextSize="32"/>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:gravity="center" android:id="@+id/tip_cancle" android:background="@drawable/blue_bottom_left_corner_box" android:padding="16dp" android:layout_width="0dp" android:layout_height="match_parent" android:text="@string/cancel" android:layout_weight="1" custom:customtTextSize="40"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:gravity="center" android:id="@+id/tip_sure" android:background="@drawable/blue_bottom_right_corner_box" android:padding="16dp" android:layout_width="0dp" android:layout_height="match_parent" android:text="@string/sure" android:layout_weight="1" custom:customtTextSize="40"/>
+    </LinearLayout>
+</LinearLayout>

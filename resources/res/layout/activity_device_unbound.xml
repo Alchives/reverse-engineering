@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@color/line" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/title_ll" android:background="#3a3a3f" android:paddingTop="@dimen/headMaginTop" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.9">
+        <ImageView android:id="@+id/setting_back" android:layout_width="0dp" android:layout_height="match_parent" android:src="@mipmap/head_back" android:scaleType="centerInside" android:layout_weight="1"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:gravity="center" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/settingWeight" android:layout_weight="3.8" custom:customtTextSize="38"/>
+        <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1.2"/>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="14">
+        <FrameLayout android:padding="36dp" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+            <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/device_unbound"/>
+        </FrameLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+            <com.chipsea.view.text.CustomTextView android:textColor="@color/darkGrey" android:gravity="center" android:id="@+id/about_okok" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20dp" android:layout_marginRight="20dp" android:text="@string/settingAboutOKOK" custom:customtTextSize="36"/>
+            <com.chipsea.view.text.CustomTextView android:textColor="@color/activityBackground" android:id="@+id/bound_okok" android:background="@drawable/blue_stroke_box" android:padding="16dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30dp" android:text="@string/settingBoundOKOK" custom:customtTextSize="36"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

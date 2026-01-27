@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android" android:oneshot="false">
+    <item android:duration="150" android:drawable="@mipmap/ble_bound_a1"/>
+    <item android:duration="140" android:drawable="@mipmap/ble_bound_a2"/>
+    <item android:duration="130" android:drawable="@mipmap/ble_bound_a3"/>
+    <item android:duration="120" android:drawable="@mipmap/ble_bound_a4"/>
+    <item android:duration="110" android:drawable="@mipmap/ble_bound_a5"/>
+    <item android:duration="120" android:drawable="@mipmap/ble_bound_a6"/>
+    <item android:duration="130" android:drawable="@mipmap/ble_bound_a7"/>
+    <item android:duration="140" android:drawable="@mipmap/ble_bound_a8"/>
+</animation-list>

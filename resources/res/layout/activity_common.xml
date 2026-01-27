@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.chipsea.view.SildingFinishLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:id="@+id/slide_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:id="@+id/parentview" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/title_layout" android:background="@color/activityBackground" android:paddingTop="@dimen/headMaginTop" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.6">
+            <ImageView android:id="@+id/common_back" android:paddingLeft="20dp" android:paddingRight="20dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/head_back"/>
+            <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:gravity="center" android:id="@+id/common_middle_text" android:layout_width="0dp" android:layout_height="wrap_content" android:text="ww" android:layout_weight="1" custom:customtTextSize="38"/>
+            <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:gravity="center" android:id="@+id/common_right_text" android:paddingLeft="20dp" android:paddingRight="20dp" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ww" custom:customtTextSize="38"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@+id/contentLinearLayout" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="14"/>
+    </LinearLayout>
+</com.chipsea.view.SildingFinishLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="center_vertical" android:orientation="horizontal" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <ImageView android:id="@+id/item_dynamic_icon" android:layout_width="25dp" android:layout_height="25dp" android:layout_marginLeft="30dp" android:layout_marginRight="26dp" android:src="@mipmap/item_body_age_icon"/>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:id="@+id/item_dynamic_value" android:paddingTop="16dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" app:customtTextSize="48" app:customtTypeface="2"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/darkGrey" android:id="@+id/item_dynamic_name" android:paddingBottom="16dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/item_dynamic_value" android:layout_alignParentLeft="true" app:customtTextSize="28" app:customtTypeface="2"/>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:id="@+id/item_dynamic_standard" android:paddingLeft="14dp" android:paddingTop="3dp" android:paddingRight="14dp" android:paddingBottom="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:customtTextSize="26" app:customtTypeface="2"/>
+            <ImageView android:id="@+id/arrawView" android:padding="16dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/arrow"/>
+        </LinearLayout>
+        <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="1px" android:layout_alignParentBottom="true"/>
+    </RelativeLayout>
+</LinearLayout>

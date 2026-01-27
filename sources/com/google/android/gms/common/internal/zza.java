@@ -1,0 +1,33 @@
+package com.google.android.gms.common.internal;
+
+import android.accounts.Account;
+import android.os.Binder;
+import android.os.RemoteException;
+import android.util.Log;
+
+/* loaded from: classes.dex */
+public final class zza extends zzao {
+    public static Account zza(zzan zzan) {
+        if (zzan != null) {
+            long clearCallingIdentity = Binder.clearCallingIdentity();
+            try {
+                return zzan.getAccount();
+            } catch (RemoteException unused) {
+                Log.w("AccountAccessor", "Remote account accessor probably died");
+            } finally {
+                Binder.restoreCallingIdentity(clearCallingIdentity);
+            }
+        }
+        return null;
+    }
+
+    @Override // java.lang.Object
+    public final boolean equals(Object obj) {
+        throw new NoSuchMethodError();
+    }
+
+    @Override // com.google.android.gms.common.internal.zzan
+    public final Account getAccount() {
+        throw new NoSuchMethodError();
+    }
+}

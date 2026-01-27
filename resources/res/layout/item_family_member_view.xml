@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@android:color/white" android:paddingTop="10dp" android:paddingBottom="10dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="6dp">
+        <com.chipsea.view.CircleImageView android:id="@+id/member_head_image" android:layout_width="63dp" android:layout_height="63dp" android:src="@mipmap/default_head_image" custom:civ_border_color="@color/borderColor" custom:civ_border_width="3dp"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:ellipsize="middle" android:id="@+id/member_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:singleLine="true" custom:customtTextSize="28" custom:customtTypeface="2"/>
+    </LinearLayout>
+    <ImageView android:id="@+id/member_delete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/member_delete"/>
+</FrameLayout>

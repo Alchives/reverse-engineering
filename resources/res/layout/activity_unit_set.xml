@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@color/line" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.chipsea.view.text.CustomTextView android:textColor="#64000000" android:paddingLeft="16dp" android:paddingTop="20dp" android:paddingBottom="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/settingLongUnit" custom:customtTextSize="32"/>
+    <RelativeLayout android:id="@+id/button_gmi" android:background="@android:color/white" android:paddingLeft="8dp" android:paddingTop="15.6dp" android:paddingRight="9dp" android:paddingBottom="15.6dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:paddingLeft="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settingUnitMKM" android:layout_alignParentLeft="true" android:layout_centerVertical="true" custom:customtTextSize="36"/>
+        <ImageView android:layout_gravity="center_vertical" android:id="@+id/unit_gmi" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true"/>
+    </RelativeLayout>
+    <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="1px"/>
+    <RelativeLayout android:id="@+id/button_ychi" android:background="@android:color/white" android:paddingLeft="8dp" android:paddingTop="15.6dp" android:paddingRight="9dp" android:paddingBottom="15.6dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:paddingLeft="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settingUnitYchi" android:layout_alignParentLeft="true" android:layout_centerVertical="true" custom:customtTextSize="36"/>
+        <ImageView android:layout_gravity="center_vertical" android:id="@+id/unit_ychi" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true"/>
+    </RelativeLayout>
+    <com.chipsea.view.text.CustomTextView android:textColor="#64000000" android:paddingLeft="16dp" android:paddingTop="20dp" android:paddingBottom="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/settingWeightUnit" custom:customtTextSize="32"/>
+    <RelativeLayout android:id="@+id/button_sjin" android:background="@android:color/white" android:paddingLeft="8dp" android:paddingTop="15.6dp" android:paddingRight="9dp" android:paddingBottom="15.6dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:paddingLeft="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_centerVertical="true" custom:customtTextSize="36"/>
+        <ImageView android:layout_gravity="center_vertical" android:id="@+id/unit_sjin" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true"/>
+    </RelativeLayout>
+    <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="1px"/>
+    <RelativeLayout android:id="@+id/button_gjin" android:background="@android:color/white" android:paddingLeft="8dp" android:paddingTop="15.6dp" android:paddingRight="9dp" android:paddingBottom="15.6dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:paddingLeft="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settingUnitGjin" android:layout_alignParentLeft="true" android:layout_centerVertical="true" custom:customtTextSize="36"/>
+        <ImageView android:layout_gravity="center_vertical" android:id="@+id/unit_gjin" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true"/>
+    </RelativeLayout>
+    <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="1px"/>
+    <RelativeLayout android:id="@+id/button_ybang" android:background="@android:color/white" android:paddingLeft="8dp" android:paddingTop="15.6dp" android:paddingRight="9dp" android:paddingBottom="15.6dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:paddingLeft="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settingUnitYbang" android:layout_alignParentLeft="true" android:layout_centerVertical="true" custom:customtTextSize="36"/>
+        <ImageView android:layout_gravity="center_vertical" android:id="@+id/unit_ybang" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true"/>
+    </RelativeLayout>
+    <RelativeLayout android:id="@+id/button_st" android:background="@android:color/white" android:paddingLeft="8dp" android:paddingTop="15.6dp" android:paddingRight="9dp" android:paddingBottom="15.6dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:paddingLeft="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settingUnitST" android:layout_alignParentLeft="true" android:layout_centerVertical="true" custom:customtTextSize="36"/>
+        <ImageView android:layout_gravity="center_vertical" android:id="@+id/unit_st" android:padding="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true"/>
+    </RelativeLayout>
+</LinearLayout>

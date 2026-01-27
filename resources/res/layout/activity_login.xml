@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@color/activityBackground" android:paddingLeft="40dp" android:paddingRight="40dp" android:layout_width="wrap_content" android:layout_height="match_parent">
+    <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.2"/>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="4dp" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.2">
+        <ImageView android:paddingLeft="1dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/phone_number_img"/>
+        <com.chipsea.view.edit.CustomEditText android:textColor="@android:color/white" android:id="@+id/login_phone_number" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="10dp" android:hint="@string/registerPhoneNumber" android:inputType="textEmailAddress" android:textCursorDrawable="@null" custom:customtTextSize="34" custom:customtTypeface="0"/>
+    </LinearLayout>
+    <View android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="1dp"/>
+    <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.4"/>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="4dp" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.2">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/password_img"/>
+        <com.chipsea.view.edit.CustomEditText android:textColor="@android:color/white" android:id="@+id/login_password" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="10dp" android:hint="@string/registerPassword" android:inputType="textPassword" android:textCursorDrawable="@null" custom:customtTextSize="34" custom:customtTypeface="0"/>
+    </LinearLayout>
+    <View android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="1dp"/>
+    <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.4"/>
+    <com.chipsea.view.text.CustomTextView android:textColor="@color/activityBackground" android:gravity="center" android:id="@+id/login" android:background="@drawable/white_corner_box" android:layout_width="match_parent" android:layout_height="0dp" android:text="@string/logonLogin" android:layout_weight="1" custom:customtTextSize="35" custom:customtTypeface="0"/>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.5">
+        <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:layout_gravity="bottom|left|center_vertical|center_horizontal|center" android:id="@+id/login_register" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/logonRegister" custom:customtTextSize="30" custom:customtTypeface="0"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:layout_gravity="bottom|right|center_vertical|center_horizontal|center" android:id="@+id/login_forget_password" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/registerForgetPwd" custom:customtTextSize="30" custom:customtTypeface="0"/>
+    </FrameLayout>
+    <LinearLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="5.8"/>
+</LinearLayout>

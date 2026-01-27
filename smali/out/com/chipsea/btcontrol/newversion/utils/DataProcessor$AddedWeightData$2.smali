@@ -1,0 +1,132 @@
+.class final Lcom/chipsea/btcontrol/newversion/utils/DataProcessor$AddedWeightData$2;
+.super Ljava/lang/Object;
+.source "DataProcessor.java"
+
+# interfaces
+.implements Lcom/chipsea/code/listener/ApiImplListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/chipsea/btcontrol/newversion/utils/DataProcessor$AddedWeightData;->upLoadData(Landroid/content/Context;Ljava/util/ArrayList;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x8
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic val$context:Landroid/content/Context;
+
+
+# direct methods
+.method constructor <init>(Landroid/content/Context;)V
+    .registers 2
+
+    .line 275
+    iput-object p1, p0, Lcom/chipsea/btcontrol/newversion/utils/DataProcessor$AddedWeightData$2;->val$context:Landroid/content/Context;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onFailure(Ljava/lang/String;I)V
+    .registers 3
+
+    return-void
+.end method
+
+.method public onSuccess(Ljava/lang/Object;Ljava/lang/reflect/Type;)V
+    .registers 6
+
+    if-nez p1, :cond_3
+
+    return-void
+
+    .line 279
+    :cond_3
+    new-instance p2, Lcom/google/gson/Gson;
+
+    invoke-direct {p2}, Lcom/google/gson/Gson;-><init>()V
+
+    .line 280
+    invoke-virtual {p2, p1}, Lcom/google/gson/Gson;->toJson(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p1
+
+    .line 281
+    const-class v0, [Lcom/chipsea/mode/RoleDataInfo;
+
+    invoke-virtual {p2, p1, v0}, Lcom/google/gson/Gson;->fromJson(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, [Lcom/chipsea/mode/RoleDataInfo;
+
+    .line 282
+    array-length p2, p1
+
+    if-lez p2, :cond_4b
+
+    .line 283
+    iget-object p2, p0, Lcom/chipsea/btcontrol/newversion/utils/DataProcessor$AddedWeightData$2;->val$context:Landroid/content/Context;
+
+    invoke-static {p2}, Lcom/chipsea/code/db/RoleDataDBUtil;->getInstance(Landroid/content/Context;)Lcom/chipsea/code/db/RoleDataDBUtil;
+
+    move-result-object p2
+
+    const/4 v0, 0x0
+
+    aget-object v1, p1, v0
+
+    invoke-virtual {v1}, Lcom/chipsea/mode/RoleDataInfo;->getRole_id()I
+
+    move-result v1
+
+    aget-object v2, p1, v0
+
+    invoke-virtual {v2}, Lcom/chipsea/mode/RoleDataInfo;->getWeight_time()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {p2, v1, v2}, Lcom/chipsea/code/db/RoleDataDBUtil;->findRoleDataByRoleIdAndTime(ILjava/lang/String;)Lcom/chipsea/mode/RoleDataInfo;
+
+    move-result-object p2
+
+    if-eqz p2, :cond_4b
+
+    .line 285
+    aget-object v1, p1, v0
+
+    invoke-virtual {v1}, Lcom/chipsea/mode/RoleDataInfo;->getId()J
+
+    move-result-wide v1
+
+    invoke-virtual {p2, v1, v2}, Lcom/chipsea/mode/RoleDataInfo;->setId(J)V
+
+    .line 286
+    aget-object p1, p1, v0
+
+    invoke-virtual {p1}, Lcom/chipsea/mode/RoleDataInfo;->getRole_id()I
+
+    move-result p1
+
+    invoke-virtual {p2, p1}, Lcom/chipsea/mode/RoleDataInfo;->setRole_id(I)V
+
+    .line 287
+    iget-object p1, p0, Lcom/chipsea/btcontrol/newversion/utils/DataProcessor$AddedWeightData$2;->val$context:Landroid/content/Context;
+
+    invoke-static {p1}, Lcom/chipsea/code/db/RoleDataDBUtil;->getInstance(Landroid/content/Context;)Lcom/chipsea/code/db/RoleDataDBUtil;
+
+    move-result-object p1
+
+    invoke-virtual {p1, p2}, Lcom/chipsea/code/db/RoleDataDBUtil;->modifyRoleDataByTime(Lcom/chipsea/mode/RoleDataInfo;)I
+
+    :cond_4b
+    return-void
+.end method

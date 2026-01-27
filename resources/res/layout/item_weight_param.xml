@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:id="@+id/progress_father_ll" android:layout_width="match_parent" android:layout_height="wrap_content" android:layoutDirection="ltr">
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@+id/progress_fl" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.chipsea.view.text.CustomTextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="0.5" custom:customtTypeface="3"/>
+            <TextView android:textSize="13sp" android:textColor="@color/weight_sampl_compar_tv" android:gravity="center_horizontal" android:id="@+id/progress_percent1" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+            <TextView android:textSize="13sp" android:textColor="@color/weight_sampl_compar_tv" android:gravity="center_horizontal" android:id="@+id/progress_percent2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+            <TextView android:textSize="13sp" android:textColor="@color/weight_sampl_compar_tv" android:gravity="center_horizontal" android:id="@+id/progress_percent3" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+            <TextView android:textSize="13sp" android:textColor="@color/weight_sampl_compar_tv" android:gravity="center_horizontal" android:id="@+id/progress_percent4" android:visibility="gone" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+            <com.chipsea.view.text.CustomTextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="0.5"/>
+        </LinearLayout>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_vertical" android:id="@+id/progress_standard" android:background="@mipmap/progress4" android:layout_width="wrap_content" android:layout_height="4dp"/>
+            <ImageView android:layout_gravity="center_vertical" android:id="@+id/progress_point" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/flage_one"/>
+        </FrameLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp">
+            <TextView android:textSize="13sp" android:textColor="#787878" android:gravity="center" android:id="@+id/progress_standard_name1" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/reportSlim" android:layout_weight="1"/>
+            <TextView android:textSize="13sp" android:textColor="#787878" android:gravity="center" android:id="@+id/progress_standard_name2" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/reportStandard" android:layout_weight="1"/>
+            <TextView android:textSize="13sp" android:textColor="#787878" android:gravity="center" android:id="@+id/progress_standard_name3" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/reportExtraBaggage" android:layout_weight="1"/>
+            <TextView android:textSize="13sp" android:textColor="#787878" android:gravity="center" android:id="@+id/progress_standard_name4" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/reportObesity" android:layout_weight="1"/>
+            <TextView android:textSize="13sp" android:textColor="#787878" android:gravity="center" android:id="@+id/progress_standard_name5" android:visibility="gone" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/reportObesity" android:layout_weight="1"/>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

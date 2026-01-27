@@ -1,0 +1,51 @@
+package com.google.android.gms.internal;
+
+/* loaded from: classes.dex */
+public abstract class zzbgq extends zzbgn implements zzbfq {
+    @Override // android.os.Parcelable
+    public final int describeContents() {
+        return 0;
+    }
+
+    @Override // java.lang.Object
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!getClass().isInstance(obj)) {
+            return false;
+        }
+        zzbgn zzbgn = (zzbgn) obj;
+        for (zzbgo<?, ?> zzbgo : zzaav().values()) {
+            if (zza(zzbgo)) {
+                if (!zzbgn.zza(zzbgo) || !zzb(zzbgo).equals(zzbgn.zzb(zzbgo))) {
+                    return false;
+                }
+            } else if (zzbgn.zza(zzbgo)) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    @Override // java.lang.Object
+    public int hashCode() {
+        int i = 0;
+        for (zzbgo<?, ?> zzbgo : zzaav().values()) {
+            if (zza(zzbgo)) {
+                i = (i * 31) + zzb(zzbgo).hashCode();
+            }
+        }
+        return i;
+    }
+
+    @Override // com.google.android.gms.internal.zzbgn
+    public Object zzgo(String str) {
+        return null;
+    }
+
+    @Override // com.google.android.gms.internal.zzbgn
+    public boolean zzgp(String str) {
+        return false;
+    }
+}

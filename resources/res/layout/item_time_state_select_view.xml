@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent">
+    <View android:id="@+id/item_time_cancle" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.8"/>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.2">
+        <LinearLayout android:orientation="vertical" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="2.3">
+            <com.chipsea.view.text.CustomTextView android:textColor="@color/activityBackground" android:gravity="center" android:id="@+id/item_time_state_1" android:padding="10dp" android:layout_width="match_parent" android:layout_height="0dp" android:text="@string/justOne" android:layout_weight="1" custom:customtTextSize="38" custom:customtTypeface="0"/>
+            <View android:background="@color/gray" android:layout_width="match_parent" android:layout_height="0.5dp"/>
+            <com.chipsea.view.text.CustomTextView android:textColor="@color/activityBackground" android:gravity="center" android:id="@+id/item_time_state_2" android:padding="10dp" android:layout_width="match_parent" android:layout_height="0dp" android:text="@string/everyDay" android:layout_weight="1" custom:customtTextSize="38" custom:customtTypeface="0"/>
+            <View android:background="@color/gray" android:layout_width="match_parent" android:layout_height="0.5dp"/>
+            <com.chipsea.view.text.CustomTextView android:textColor="@color/activityBackground" android:gravity="center" android:id="@+id/item_time_state_3" android:padding="10dp" android:layout_width="match_parent" android:layout_height="0dp" android:text="@string/monToFri" android:layout_weight="1" custom:customtTextSize="38" custom:customtTypeface="0"/>
+        </LinearLayout>
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/darkGrey" android:gravity="center" android:id="@+id/item_time_state_cancle" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginTop="13dp" android:layout_marginBottom="20dp" android:text="@string/cancle" android:layout_weight="0.7" custom:customtTextSize="38" custom:customtTypeface="0"/>
+    </LinearLayout>
+</LinearLayout>

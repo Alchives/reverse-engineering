@@ -1,0 +1,45 @@
+.class final synthetic Lcom/google/android/gms/fitness/zzn;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lcom/google/android/gms/common/internal/zzbo;
+
+
+# static fields
+.field static final zzgnw:Lcom/google/android/gms/common/internal/zzbo;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Lcom/google/android/gms/fitness/zzn;
+
+    invoke-direct {v0}, Lcom/google/android/gms/fitness/zzn;-><init>()V
+
+    sput-object v0, Lcom/google/android/gms/fitness/zzn;->zzgnw:Lcom/google/android/gms/common/internal/zzbo;
+
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final zzb(Lcom/google/android/gms/common/api/Result;)Ljava/lang/Object;
+    .registers 2
+
+    check-cast p1, Lcom/google/android/gms/fitness/result/DataSourcesResult;
+
+    invoke-virtual {p1}, Lcom/google/android/gms/fitness/result/DataSourcesResult;->getDataSources()Ljava/util/List;
+
+    move-result-object p1
+
+    return-object p1
+.end method

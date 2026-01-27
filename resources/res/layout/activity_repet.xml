@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="@color/white" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/title_base"/>
+        <LinearLayout android:orientation="vertical" android:background="@color/rd_open_bg" android:layout_width="match_parent" android:layout_height="300dp">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp">
+                    <TextView android:textSize="50sp" android:textColor="@color/white" android:id="@+id/current_value_tv" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:textSize="16sp" android:textColor="@color/white" android:id="@+id/current_tip_tv" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="120dp" android:layout_marginTop="10dp">
+                    <com.chipsea.btcontrol.newversion.view.widget.BodyroundTrendView android:id="@+id/trendView" android:layout_width="match_parent" android:layout_height="match_parent"/>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@+id/compare_ll" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="15dp">
+                <LinearLayout android:orientation="vertical" android:paddingLeft="50dp" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+                    <TextView android:textSize="13sp" android:textColor="@color/white" android:id="@+id/distance_last_tip_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dynamicCompareLastWeek"/>
+                    <TextView android:textSize="20sp" android:textColor="@color/white" android:id="@+id/distance_last_value_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-0.5"/>
+                </LinearLayout>
+                <LinearLayout android:gravity="right" android:orientation="vertical" android:paddingRight="50dp" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+                    <TextView android:textSize="13sp" android:textColor="@color/white" android:id="@+id/distance_target_tip_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dynamicCompareGoal"/>
+                    <TextView android:textSize="20sp" android:textColor="@color/white" android:id="@+id/distance_target_value_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-0.5"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@+id/weight_sample_com_ll" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="18sp" android:textColor="@color/rd_close_bg" android:layout_gravity="center_horizontal" android:id="@+id/weight_proportion_tv" android:paddingLeft="10dp" android:paddingRight="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="25dp" android:text="@string/height_proportion_tip"/>
+            <TextView android:textSize="15sp" android:textColor="@color/weight_sampl_compar_tv" android:layout_gravity="center_horizontal" android:id="@+id/weight_bi_tip_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="@string/compare_sample"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="130dp" android:layout_marginTop="10dp">
+                <com.chipsea.btcontrol.newversion.view.widget.WeightTrendView android:id="@+id/weight_trend_wtv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="50dp" android:layout_marginRight="25dp" app:bgcolor="#ffffff" app:isScroll="false" app:linecolor="#ffc428" app:xylinecolor="#e2e2e2" app:xylinewidth="1dp" app:xytextcolor="#7e7e7e" app:xytextsize="12sp"/>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15dp">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="15dp" android:src="@mipmap/index_tip_left"/>
+            <TextView android:textSize="16sp" android:textColor="@color/rd_close_bg" android:id="@+id/cur_weight_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dynamicCurWeight"/>
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15dp" android:src="@mipmap/index_tip_right"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@+id/index_leve_ll" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp"/>
+    </LinearLayout>
+</ScrollView>

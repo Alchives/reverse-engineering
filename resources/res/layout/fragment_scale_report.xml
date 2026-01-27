@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:paddingTop="16dp" android:layout_width="match_parent" android:layout_height="match_parent">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:id="@+id/fate_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" custom:customtTextSize="180" custom:customtTypeface="4"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="@string/reportCode" android:layout_toRightOf="@+id/fate_value" android:layout_alignParentTop="true" custom:customtTextSize="30" custom:customtTypeface="2"/>
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingBottom="10dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:id="@+id/fate_reach_count" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:customtTextSize="32" custom:customtTypeface="2"/>
+        <TextView android:background="@android:color/white" android:layout_width="1dp" android:layout_height="12dp" android:layout_marginLeft="12dp" android:layout_marginRight="12dp"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:id="@+id/fate_unreach_count" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:customtTextSize="32" custom:customtTypeface="2"/>
+    </LinearLayout>
+    <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:gravity="top|center_vertical|center_horizontal|center" android:id="@+id/fate_tip" android:layout_width="match_parent" android:layout_height="wrap_content" custom:customtTextSize="30" custom:customtTypeface="0"/>
+</LinearLayout>

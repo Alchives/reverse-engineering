@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/white_corner_box_dialog" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="3">
+        <LinearLayout android:orientation="vertical" android:background="@drawable/white_top_corner_box" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:orientation="horizontal" android:paddingLeft="20dp" android:paddingRight="20dp" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+                <com.chipsea.view.text.CustomTextView android:textColor="@color/darkGrey" android:id="@+id/add_weight_ruler_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/roleDataAdd" android:layout_alignParentLeft="true" android:layout_centerVertical="true" custom:customtTextSize="36" custom:customtTypeface="2"/>
+                <ImageView android:id="@+id/add_weight_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/role_add_cancel" android:layout_alignParentRight="true"/>
+            </RelativeLayout>
+            <com.chipsea.view.text.CustomTextView android:textColor="@color/blue" android:gravity="center" android:id="@+id/add_weight_ruler_value" android:paddingTop="10dp" android:paddingBottom="26dp" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="2" custom:customtTextSize="180" custom:customtTypeface="4"/>
+        </LinearLayout>
+        <FrameLayout android:background="@drawable/blue_bottom_corner_box" android:paddingBottom="50dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.chipsea.view.ruler.RulerWheel android:layout_gravity="center" android:id="@+id/add_weight_ruler" android:layout_width="match_parent" android:layout_height="match_parent" custom:lineColorMax="@color/black" custom:lineColorMin="@color/black" custom:lineDivider="10dp" custom:maxValue="2000" custom:mode="0" custom:rulerTextColor="@color/black" custom:rulerTextSize="15" custom:scaleWidth="1dp" custom:showScaleValue="true"/>
+            <ImageView android:layout_gravity="center" android:background="@android:color/white" android:layout_width="2dp" android:layout_height="match_parent" android:layout_marginBottom="14dp"/>
+        </FrameLayout>
+    </LinearLayout>
+    <ImageView android:id="@+id/add_sure" android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginTop="20dp" android:src="@mipmap/add_ok" android:layout_weight="1"/>
+</LinearLayout>

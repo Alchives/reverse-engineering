@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:gravity="center_horizontal" android:orientation="vertical" android:paddingLeft="20dp" android:paddingRight="20dp" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.1"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:gravity="center" android:id="@+id/item_swipe_weight_state" android:paddingBottom="20dp" android:layout_width="0dp" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="6" custom:customtTextSize="24" custom:customtTypeface="2"/>
+        <ImageView android:id="@+id/item_swipe_weight_state_image" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:layout_weight="1.1"/>
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:background="@mipmap/weight_bg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:layout_gravity="center" android:id="@+id/item_swipe_weight_value" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:customtTextSize="170" custom:customtTypeface="5"/>
+            <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:layout_gravity="center" android:id="@+id/item_swipe_weight_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:customtTextSize="30" custom:customtTypeface="5"/>
+        </LinearLayout>
+        <com.chipsea.view.gif.GifImageView android:layout_gravity="center" android:id="@+id/item_swipe_weight_gif" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitCenter"/>
+        <ImageView android:layout_gravity="bottom|right|center_vertical|center_horizontal|center" android:id="@+id/item_swipe_weight_add" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/weight_add"/>
+    </FrameLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingTop="30dp" android:paddingBottom="20dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingRight="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1">
+            <com.chipsea.view.text.CustomTextView android:textColor="@color/darkGrey" android:id="@+id/item_swipe_week_compare_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:customtTextSize="30" custom:customtTypeface="2"/>
+            <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:id="@+id/item_swipe_week_compare_value" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:customtTextSize="50" custom:customtTypeface="4"/>
+        </LinearLayout>
+        <TextView android:background="@color/gray" android:layout_width="1dp" android:layout_height="match_parent" android:layout_marginTop="10dp" android:layout_marginBottom="10dp"/>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingLeft="18dp" android:paddingRight="18dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="100dp">
+            <com.chipsea.view.text.CustomTextView android:textColor="@color/darkGrey" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BMI" custom:customtTextSize="30" custom:customtTypeface="2"/>
+            <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:id="@+id/item_swipe_weight_bmi_value" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:customtTextSize="50" custom:customtTypeface="4"/>
+        </LinearLayout>
+        <TextView android:background="@color/gray" android:layout_width="1dp" android:layout_height="match_parent" android:layout_marginTop="10dp" android:layout_marginBottom="10dp"/>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingLeft="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.chipsea.view.text.CustomTextView android:textColor="@color/darkGrey" android:id="@+id/item_swipe_goal_compare_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:customtTextSize="30" custom:customtTypeface="2"/>
+            <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:id="@+id/item_swipe_goal_compare_value" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:customtTextSize="50" custom:customtTypeface="4"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

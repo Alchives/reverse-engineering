@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:background="@mipmap/role_add_bg" android:paddingLeft="20dp" android:paddingTop="100dp" android:paddingRight="20dp" android:paddingBottom="100dp" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@+id/role_fragmnet" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="5.6"/>
+        <RelativeLayout android:paddingLeft="16dp" android:paddingRight="16dp" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+            <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:gravity="center" android:id="@+id/role_add_up" android:background="@mipmap/role_add_up" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/up" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" custom:customtTextSize="38" custom:customtTypeface="0"/>
+            <com.chipsea.view.text.CustomTextView android:textColor="@color/blue" android:gravity="center" android:id="@+id/role_add_down" android:background="@mipmap/role_add_down" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/down" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" custom:customtTextSize="38" custom:customtTypeface="0"/>
+        </RelativeLayout>
+    </LinearLayout>
+</FrameLayout>

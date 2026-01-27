@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.chipsea.view.SildingFinishLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:id="@+id/slide_layout" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:id="@+id/detail_bg" android:background="@mipmap/detail_weigh_bg" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/title_layout" android:paddingTop="@dimen/headMaginTop" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.6">
+            <ImageView android:id="@+id/detail_back" android:layout_width="0dp" android:layout_height="wrap_content" android:src="@mipmap/detail_back" android:layout_weight="1"/>
+            <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:gravity="center" android:id="@+id/detail_text" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="4" custom:customtTextSize="38"/>
+            <ImageView android:gravity="center" android:id="@+id/detail_share" android:visibility="invisible" android:layout_width="0dp" android:layout_height="wrap_content" android:src="@mipmap/detail_share" android:layout_weight="1"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@+id/contentLinearLayout" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="14">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.9">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingRight="20dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:id="@+id/detail_tag_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/detail_weight"/>
+                    <com.chipsea.view.text.CustomTextView android:textColor="#84000000" android:gravity="center" android:id="@+id/detail_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="22dp" custom:customtTextSize="122" custom:customtTypeface="4"/>
+                </LinearLayout>
+                <com.chipsea.view.text.CustomTextView android:textColor="@color/darkGrey" android:id="@+id/detail_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dynamicCurWeight" custom:customtTextSize="30" custom:customtTypeface="2"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:paddingLeft="20dp" android:paddingRight="20dp" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="2.8">
+                <android.support.v4.view.ViewPager android:id="@+id/report_detail_viewpager" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.3">
+                <TextView android:id="@+id/detail_point1" android:background="@drawable/detail_on" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginRight="12dp"/>
+                <TextView android:id="@+id/detail_point2" android:background="@drawable/detail_off" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginRight="12dp"/>
+                <TextView android:id="@+id/detail_point3" android:background="@drawable/detail_off" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginRight="12dp"/>
+                <TextView android:id="@+id/detail_point4" android:background="@drawable/detail_off" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginRight="12dp"/>
+                <TextView android:id="@+id/detail_point5" android:background="@drawable/detail_off" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginRight="12dp"/>
+                <TextView android:id="@+id/detail_point6" android:background="@drawable/detail_off" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginRight="12dp"/>
+                <TextView android:id="@+id/detail_point7" android:background="@drawable/detail_off" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginRight="12dp"/>
+                <TextView android:id="@+id/detail_point8" android:background="@drawable/detail_off" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginRight="12dp"/>
+                <TextView android:id="@+id/detail_point9" android:background="@drawable/detail_off" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginRight="12dp"/>
+                <TextView android:id="@+id/detail_point10" android:background="@drawable/detail_off" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginRight="12dp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</com.chipsea.view.SildingFinishLayout>

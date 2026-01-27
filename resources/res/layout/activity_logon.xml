@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@color/activityBackground" android:padding="@dimen/commonPaddingTop" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:gravity="right|center_vertical|center_horizontal|center" android:id="@+id/logon_visitor" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="0dp" android:text="@string/logonVisitor" android:layout_weight="0.8" custom:customtTextSize="35" custom:customtTypeface="2"/>
+    <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="0dp" android:src="@mipmap/logon_icon" android:layout_weight="5"/>
+    <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.2"/>
+    <com.chipsea.view.text.CustomTextView android:textColor="@color/activityBackground" android:gravity="center" android:id="@+id/logon_register" android:background="@drawable/white_corner_box" android:layout_width="match_parent" android:layout_height="0dp" android:text="@string/logonRegister" android:layout_weight="1" custom:customtTextSize="35" custom:customtTypeface="2"/>
+    <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.4"/>
+    <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:gravity="center" android:id="@+id/logon_login" android:background="@drawable/transpatrent_solid_white_stroke_box" android:layout_width="match_parent" android:layout_height="0dp" android:text="@string/logonLogin" android:layout_weight="1" custom:customtTextSize="35" custom:customtTypeface="2"/>
+    <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.2"/>
+    <LinearLayout android:gravity="top|center_vertical|center_horizontal|center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="2">
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/darkGrey" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/logonTip1" custom:customtTextSize="28" custom:customtTypeface="2"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/darkGrey" android:gravity="center" android:id="@+id/logon_liences" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/logonTip2" custom:customtTextSize="30" custom:customtTypeface="2"/>
+    </LinearLayout>
+</LinearLayout>

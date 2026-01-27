@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/cache_clean_box" android:layout_width="200dp" android:layout_height="140dp">
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:id="@+id/clean_point_layout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:id="@+id/clean_point1" android:background="@drawable/clean_round_box_on" android:layout_width="10dp" android:layout_height="10dp" android:layout_marginRight="10dp"/>
+                <TextView android:id="@+id/clean_point2" android:background="@drawable/clean_round_box_off" android:layout_width="10dp" android:layout_height="10dp" android:layout_marginRight="10dp"/>
+                <TextView android:id="@+id/clean_point3" android:background="@drawable/clean_round_box_off" android:layout_width="10dp" android:layout_height="10dp" android:layout_marginRight="10dp"/>
+                <TextView android:id="@+id/clean_point4" android:background="@drawable/clean_round_box_off" android:layout_width="10dp" android:layout_height="10dp"/>
+            </LinearLayout>
+            <ImageView android:layout_gravity="center" android:id="@+id/clean_ok" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/cache_clean_ok"/>
+        </FrameLayout>
+        <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:id="@+id/clean_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30dp" app:customtTextSize="40" app:customtTypeface="2"/>
+    </LinearLayout>
+</LinearLayout>

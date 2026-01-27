@@ -1,0 +1,14 @@
+.class synthetic Lcom/chipsea/btcontrol/activity/setting/AccountActivity$1;
+.super Ljava/lang/Object;
+.source "AccountActivity.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/chipsea/btcontrol/activity/setting/AccountActivity;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1008
+    name = null
+.end annotation

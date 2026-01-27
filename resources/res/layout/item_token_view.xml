@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@drawable/white_corner_box" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:gravity="center" android:layout_gravity="center_horizontal" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tokenTitle" custom:customtTextSize="40"/>
+    <com.chipsea.view.text.CustomTextView android:textColor="@color/darkGrey" android:gravity="center" android:layout_gravity="center_horizontal" android:paddingLeft="16dp" android:paddingRight="16dp" android:paddingBottom="16dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tokenTip" custom:customtTextSize="32"/>
+    <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:gravity="center" android:id="@+id/tip_sure" android:background="@drawable/blue_bottom_small_corner_box" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/sure" custom:customtTextSize="40"/>
+</LinearLayout>

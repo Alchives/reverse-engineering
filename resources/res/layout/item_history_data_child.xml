@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="horizontal" android:background="@drawable/background_with_shadow" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="1dp" android:layout_marginTop="1dp" android:layout_marginRight="1dp" android:layout_marginBottom="1dp">
+    <LinearLayout android:gravity="center" android:layout_gravity="left|center_vertical|center_horizontal|center" android:orientation="vertical" android:id="@+id/item_history_data_child_ll" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@+id/item_history_data_child_icon" android:padding="6dp" android:layout_width="30dp" android:layout_height="30dp"/>
+        <LinearLayout android:gravity="center" android:layout_gravity="left|center_vertical|center_horizontal|center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="12sp" android:textColor="#8c8c8c" android:id="@+id/item_history_data_child_name" android:paddingLeft="2dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:textSize="14sp" android:textColor="#505050" android:id="@+id/item_history_data_child_value" android:paddingLeft="2dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:textSize="12sp" android:textColor="@android:color/white" android:id="@+id/item_history_data_child_standard" android:paddingLeft="11dp" android:paddingTop="2dp" android:paddingRight="11dp" android:paddingBottom="2dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

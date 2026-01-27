@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@drawable/white_corner_box_dialog" android:layout_width="match_parent" android:layout_height="240dp">
+    <RelativeLayout android:background="@drawable/blue_solid_corner_box" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:ellipsize="end" android:paddingLeft="5dp" android:paddingRight="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rlTitle1" android:layout_toLeftOf="@+id/item_r_l_cancle" android:layout_centerVertical="true" custom:customtTextSize="36" custom:customtTypeface="0"/>
+        <ImageView android:layout_gravity="right" android:id="@+id/item_r_l_cancle" android:paddingBottom="28dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="15dp" android:src="@mipmap/role_add_cancel" android:layout_alignParentRight="true"/>
+    </RelativeLayout>
+    <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:gravity="center" android:id="@+id/item_r_l_login" android:paddingTop="20dp" android:paddingBottom="20dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/rlLogin" custom:customtTextSize="34" custom:customtTypeface="0"/>
+    <View android:background="@color/gray" android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginLeft="20dp" android:layout_marginRight="20dp"/>
+    <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:gravity="center" android:id="@+id/item_r_l_register" android:paddingTop="20dp" android:paddingBottom="20dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/rlRegister" custom:customtTextSize="34" custom:customtTypeface="0"/>
+</LinearLayout>

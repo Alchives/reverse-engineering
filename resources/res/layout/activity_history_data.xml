@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@color/line" android:layout_width="match_parent" android:layout_height="match_parent">
+    <FrameLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/history_ll" android:background="@color/activityBackground" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.6">
+        <ImageView android:layout_gravity="left|center_vertical|center_horizontal|center" android:id="@+id/history_back" android:paddingLeft="20dp" android:paddingRight="26dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@mipmap/flag_arrow"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/histotyWeightTitle" custom:customtTextSize="38"/>
+        <com.chipsea.view.text.CustomTextView android:textStyle="bold" android:textColor="@android:color/white" android:gravity="center" android:layout_gravity="right" android:id="@+id/history_add" android:paddingLeft="26dp" android:paddingRight="20dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="+" custom:customtTextSize="50"/>
+    </FrameLayout>
+    <com.chipsea.view.complexlistview.LRecyclerView android:id="@+id/histoy_data_list" android:background="@color/line" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="0dp" android:fillViewport="true" android:layout_weight="14" android:overScrollMode="never"/>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/histoy_data_email" android:background="@android:color/white" android:paddingTop="20dp" android:paddingBottom="20dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp">
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/email_share_title" android:drawableLeft="@mipmap/email_share_icon" android:drawablePadding="16dp" custom:customtTextSize="36" custom:customtTypeface="2"/>
+    </LinearLayout>
+</LinearLayout>

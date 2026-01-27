@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="2.6">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/about_okok_log"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/black" android:id="@+id/about_okok_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" custom:customtTextSize="30"/>
+    </LinearLayout>
+    <FrameLayout android:background="#ededf3" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="3">
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/activityBackground" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@+id/about_check_update" android:background="@drawable/goal_sure_button_on" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="60dp" android:layout_marginTop="60dp" android:layout_marginRight="60dp" android:text="@string/settingCheckVersion" custom:customtTextSize="36"/>
+        <com.chipsea.view.text.CustomTextView android:textColor="@color/darkGrey" android:layout_gravity="bottom|center_vertical|center_horizontal|center" android:id="@+id/about_check" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="60dp" android:text="@string/settingVersionTip" custom:customtTextSize="28"/>
+    </FrameLayout>
+</LinearLayout>

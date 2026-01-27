@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <cn.bingoogolapple.swipeitemlayout.BGASwipeItemLayout android:id="@+id/swipe_view" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="50dp" app:bga_sil_bottomMode="0" app:bga_sil_swipeDirection="0">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="#ed4242" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <ImageView android:id="@+id/item_swipe_delete" android:padding="20dp" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/delete"/>
+        </LinearLayout>
+        <FrameLayout android:paddingLeft="15dp" android:paddingRight="15dp" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="left|center_vertical|center_horizontal|center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10dp" android:src="@mipmap/history_icon"/>
+                <TextView android:textSize="14sp" android:textColor="#646464" android:id="@+id/item_history_data_date" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <com.chipsea.view.text.CustomTextView android:textColor="@color/darkGrey" android:id="@+id/item_history_data_time" android:layout_width="wrap_content" android:layout_height="wrap_content" app:customtTextSize="32" app:customtTypeface="2"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="right|center_vertical|center_horizontal|center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="14sp" android:textColor="#646464" android:id="@+id/weight_item_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="15dp" android:text="xxx"/>
+                <ImageView android:id="@+id/item_history_tag_img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/history_down"/>
+            </LinearLayout>
+        </FrameLayout>
+    </cn.bingoogolapple.swipeitemlayout.BGASwipeItemLayout>
+</LinearLayout>

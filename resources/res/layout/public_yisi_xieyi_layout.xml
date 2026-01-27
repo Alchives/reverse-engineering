@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="center" android:orientation="horizontal" android:id="@+id/agreementLayout" android:paddingLeft="30dp" android:paddingTop="10dp" android:paddingRight="30dp" android:paddingBottom="10dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <CheckBox android:id="@+id/xieyi_cb" android:background="@drawable/register_xy_bg" android:layout_width="20dp" android:layout_height="20dp" android:checked="false" android:button="@null"/>
+    <TextView android:textSize="15sp" android:textColor="@color/index_tip_text" android:id="@+id/protocol_txt_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:text="@string/register_privacy_protocol_txt"/>
+</LinearLayout>

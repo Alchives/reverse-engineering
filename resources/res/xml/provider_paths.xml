@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <root-path name="external_storage_root" path="."/>
+    <external-path name="external_files" path="."/>
+    <external-path name="root_path" path="."/>
+    <external-path name="photo_file_path" path="/"/>
+    <external-path name="camera_photos" path=""/>
+    <external-cache-path name="chipsea_download" path="download"/>
+</paths>

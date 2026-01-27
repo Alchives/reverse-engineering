@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:background="@color/blue" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="@dimen/headMaginTop" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.6">
+            <ImageView android:id="@+id/report_back" android:layout_width="0dp" android:layout_height="wrap_content" android:src="@mipmap/flag_arrow" android:layout_weight="1"/>
+            <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:gravity="center" android:id="@+id/report_cur_name" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3.8" custom:customtTextSize="38"/>
+            <ImageView android:id="@+id/report_share" android:visibility="invisible" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginRight="-6dp" android:src="@mipmap/flag_share_white" android:layout_weight="1.2"/>
+        </LinearLayout>
+        <ScrollView android:id="@+id/report_scrollview" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="0dp" android:fillViewport="true" android:layout_weight="14" android:overScrollMode="never">
+            <LinearLayout android:orientation="vertical" android:background="@color/blue" android:layout_width="match_parent" android:layout_height="match_parent">
+                <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:background="@drawable/white_circle_corner_box" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp">
+                    <ImageView android:id="@+id/report_left" android:padding="12dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/report_arrow_left"/>
+                    <com.chipsea.view.text.CustomTextView android:textColor="@android:color/white" android:id="@+id/report_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2015/05/15" custom:customtTextSize="30" custom:customtTypeface="2"/>
+                    <ImageView android:id="@+id/report_right" android:padding="12dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/report_arrow_right"/>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@+id/report_data_fragment" android:paddingLeft="20dp" android:paddingRight="20dp" android:layout_width="match_parent" android:layout_height="220dp"/>
+                <LinearLayout android:orientation="vertical" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <com.chipsea.view.UnScrollGridView android:gravity="center" android:id="@+id/report_gridview" android:background="@color/gray" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:horizontalSpacing="1px" android:verticalSpacing="1px" android:stretchMode="columnWidth" android:numColumns="2"/>
+                    <TextView android:background="@color/gray" android:layout_width="match_parent" android:layout_height="1dp"/>
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <ImageView android:layout_gravity="bottom|right|center_vertical|center_horizontal|center" android:id="@+id/report_delete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10dp" android:layout_marginBottom="12dp" android:src="@mipmap/report_roledata_delete"/>
+</FrameLayout>
